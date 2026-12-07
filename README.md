@@ -5,6 +5,7 @@ A simple and secure random password generator built using Python. It allows user
 Features
 
 -Custom password length (1–128 characters)
+
 -Uppercase letters (A–Z)
 -Lowercase letters (a–z)
 -Numbers (0–9)
