@@ -1,6 +1,6 @@
 Random Password Generator (Python)
 
-A simple and secure random password generator built using Python. It allows users to create passwords of their desired length by selecting different character types.
+A simple and secure random password generator built using Python. It allows users to generate passwords of their desired length by selecting different character types.
 
 Features
 
@@ -20,4 +20,3 @@ Technologies Used
 -secrets module
 -string module
 -sys module
-
